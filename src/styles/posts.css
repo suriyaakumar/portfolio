@@ -140,6 +140,35 @@
     color: var(--accent-heart) !important;
   }
 
+    .content pre.astro-code {
+      --astro-code-background: var(--paper-dim);
+      --astro-code-foreground: var(--ink);
+
+      --astro-code-token-comment: var(--ink-faint);
+      --astro-code-token-string: var(--accent-brain);
+      --astro-code-token-string-expression: var(--accent-brain);
+      --astro-code-token-keyword: var(--accent-heart);
+      --astro-code-token-function: var(--accent-face);
+      --astro-code-token-constant: var(--accent-heart);
+      --astro-code-token-parameter: var(--ink);
+      --astro-code-token-punctuation: var(--ink-soft);
+      --astro-code-token-link: var(--accent-brain);
+
+      padding: 1rem;
+      border: 1px solid var(--paper-edge);
+      border-radius: 6px;
+      font-family: var(--font-mono);
+      font-size: 0.9rem;
+      line-height: 1.6;
+      text-wrap: auto;
+    }
+
+    /* Clear the existing inline-code styling inside blocks. */
+    .content pre > code {
+      background: transparent;
+      padding: 0;
+      font: inherit;
+    }
 
   .content code {
     font-family: var(--font-mono);

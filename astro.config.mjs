@@ -14,6 +14,11 @@ export default defineConfig({
     responsiveStyles: true,
     layout: "constrained",
   },
+  markdown: {
+    shikiConfig: {
+      theme: 'css-variables',
+    },
+  },
   vite: {
     // Keep production builds from replacing a running dev server's React runtime.
     cacheDir: process.env.NODE_ENV === 'production'

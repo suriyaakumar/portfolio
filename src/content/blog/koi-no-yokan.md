@@ -1,0 +1,21 @@
+---
+title: "Koi No Yokan"
+description: "The premonition of love"
+date: 2026-11-29
+tags: ["personal"]
+---
+
+Tis the season, folks!
+
+```
+koi no yokan /ˌkɔɪ noʊ ˈjoʊkɑːn/
+noun [uncountable] · Japanese loanphrase
+
+1. The quiet intuition or presentiment upon first meeting someone that one will inevitably fall in love with them in the future; a premonition of love (distinguished from *love at first sight*).
+```
+
+I love phrases that are unique and irreplaceable. I've been trying to find a suitable alternative for it in my own langauge for a while now but nothing rolls off the tongue quite like it.
+
+Maybe, *Yuánfèn* is a close one in that vein but it's Chinese and applies to any deeper connection and it feels destined rather than something inwards and mysterious.
+
+I also like that it reminds me of the *koi* fish and according to Japanese folklore, a koi fish that swims up the steep waterfalls of the Yellow River, transforms into a dragon, making it is a sign of strength and fortune.
