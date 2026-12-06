@@ -19,3 +19,7 @@ I love phrases that are unique and irreplaceable. I've been trying to find a sui
 Maybe, *Yuánfèn* is a close one in that vein but it's Chinese and applies to any deeper connection and it feels destined rather than something inwards and mysterious.
 
 I also like that it reminds me of the *koi* fish and according to Japanese folklore, a koi fish that swims up the steep waterfalls of the Yellow River, transforms into a dragon, making it is a sign of strength and fortune.
+
+Very rare that something encapsulates my romantic philosophy as neat as this one. It's a joy to have felt this and share this word with you.
+
+Cheers!
